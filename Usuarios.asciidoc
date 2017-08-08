@@ -45,31 +45,31 @@ los *grupos* existentes en la plataforma.
 | Eliminar grupo
 
 | Usuario
-| icon:check[]
-| icon:times[]
-| icon:times[]
-| icon:times[]
-| icon:times[]
-| icon:times[]
-| icon:times[]
+| ✅
+| ❌
+| ❌
+| ❌
+| ❌
+| ❌
+| ❌
 
 | Administrador
-| icon:check[]
-| icon:check[]
-| icon:check[]
-| icon:check[]
-| icon:times[]
-| icon:times[]
-| icon:times[]
+| ✅
+| ✅
+| ✅
+| ✅
+| ❌
+| ❌
+| ❌
 
 | Propietario
-| icon:check[]
-| icon:check[]
-| icon:check[]
-| icon:check[]
-| icon:check[]
-| icon:check[]
-| icon:check[]
+| ✅
+| ✅
+| ✅
+| ✅
+| ✅
+| ✅
+| ✅
 |===============================================================================
 
 ### Gestores
