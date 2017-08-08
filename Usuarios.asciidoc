@@ -1,0 +1,80 @@
+La plataforma permitirá el registro de nuevos usuarios. Para el proceso de
+registro, se requerirán los siguientes siguientes atributos:
+
+* Nombre de usuario
+* Correo electrónico
+* Contraseña
+
+El proceso de registro requerirá una verificación por parte del usuario. Para
+ello se le enviará un correo con un enlace que tendrá que abrir para que se
+considere válida la cuenta.
+
+[NOTE]
+El usuario no podrá hacer _login_ mientras su correo no haya sido verificado.
+El proceso de _login_ devolverá un error.
+
+Existirán los siguientes roles:
+
+* *Usuarios de la plataforma*: Son los usuarios que realizarán peticiones de
+licencias. Estos usuarios pueden pertenecer a varios grupos simultáneamente.
+Sólo tienen visibilidad de los grupos a los que pertenecen.
+Dentro de cada *grupo*, a su vez, los usuarios podrán tener diferentes roles:
+  ** *Usuario estándar*: Sólamente tiene permiso para realizar peticiones de
+  nuevas licencias para las *organizaciones* ya existentes del *grupo*.
+  ** *Administrador*: Además de los permisos de los usuarios estándares,
+  pueden añadir nuevas *organizaciones* al grupo, así como añadir nuevos
+  usuarios al grupo.
+  ** *Propietarios*: Sólo existe uno por cada grupo, es el usuario que creó
+  el grupo. Además de los permisos de los administradores, pueden promover
+  usuarios estándares a administradores o degradar administradores a usuarios
+  estándares.
+* *Gestories de la plataforma*: Son los usuarios que aprueban las peticiones
+de licencias. No pertenecen a ningún *grupo* y tienen visibilidad de todos
+los *grupos* existentes en la plataforma.
+
+.Tabla de roles
+[cols="<p,^2p,^2p,^2p,^2p,^2p,^2p,^2p"]
+|===============================================================================
+|
+| Pedir liciencias
+| Añadir organizaciones
+| Invitar usuarios
+| Expulsar usuarios
+| Expulsar admins
+| Promover/degradar administradores
+| Eliminar grupo
+
+| Usuario
+| icon:check[]
+| icon:times[]
+| icon:times[]
+| icon:times[]
+| icon:times[]
+| icon:times[]
+| icon:times[]
+
+| Administrador
+| icon:check[]
+| icon:check[]
+| icon:check[]
+| icon:check[]
+| icon:times[]
+| icon:times[]
+| icon:times[]
+
+| Propietario
+| icon:check[]
+| icon:check[]
+| icon:check[]
+| icon:check[]
+| icon:check[]
+| icon:check[]
+| icon:check[]
+|===============================================================================
+
+### Gestores
+
+Los gestores de la plataforma son aquellos usuarios especiales que pueden
+aprobar las peticiones de licencias. Existirá un usuario por defecto con
+nombre de usario "admin" y contraseña "admin". Este gestor podrá crear más
+usuarios gestores.
