@@ -1,0 +1,66 @@
+Los usuarios podrán crear *grupos* en la plataforma. Inicialmente los usuarios
+recién creados no pertenecerán a ningún grupo. Tendrán la posibilidad de crear
+un nuevo grupo, en el cual asumirán el rol de *propietario* o aceptar una
+invitación a un grupo ya existente.
+
+Para invitar un usuario a un grupo, el usuario que invita deberá tener, al menos
+priviliegios de administrador sobre el grupo. A la hora de invitar, se pedirá
+una dirección de correo, si el usuario que es invitado ya pertenece al sistema,
+éste pasará a formar parte del grupo. En caso de que el usuario no esté
+registrado se producirá un error.
+
+El identificador del grupo incluirá el nombre del usuario que lo ha creado y el
+nombre del grupo, esto permite que diferentes usuarios puedan crear grupos con
+el mismo nombre.
+
+.Grupos de usuarios
+====
+Si un usuario "Usuario" crea un grupo "Grupo", el identificador del grupo será
+"Usuario/Grupo". Podrán existir dos grupos llamados "John/Test" y "Doe/Test".
+====
+
+Los grupos pueden ser de dos tipos: *Teldat* o *redborder*. El tipo de grupo
+se configurará a la hora de crearlos. Dependiendo del tipo del grupo, las
+licencias que se generen serán para un tipo de sensor u otro.
+
+.Sensores en cada grupo
+[cols="2a,a"]
+|===============================================================================
+
+^| *Sensores Teldat*
+[options="header"]
+!===
+! Modelo        ! Product Type
+! Teldat V      ! 191
+! Teldat M1     ! 199
+! H2 Auto       ! 217
+! Teldat iM8    ! 219
+! H2 Auto Plus  ! 221
+! Atlas i70     ! 223
+! H2 Rail       ! 227
+! Atlas 60      ! 187
+! Generic       ! 999
+!===
+
+^| *Sensores Redborder*
+[options="header"]
+!===
+! Modelo
+! IPS
+! Social
+! Social
+! Vault
+!===
+
+|===============================================================================
+
+### Modo de licenciamiento
+
+Un grupo puede estar configurado para funcionar en modo *global* o en modo
+*organización*.
+
+* *Modo global*: En este modo las licencias generadas funcionarán para
+un _cluster_ en concreto. La licencia será válida para todo el _cluster_.
+* [[modo-organizacion]] *Modo organización*: En este modo las licencias que se
+generan sólamente serán válidas para una organización *dentro* de un _cluster_,
+no para todo el _cluster_.
